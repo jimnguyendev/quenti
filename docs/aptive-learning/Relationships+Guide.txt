@@ -1,0 +1,217 @@
+﻿Relationships Guide
+What the product is made of
+At a high level, the product has five moving parts that work together on every practice test:
+
+* Knowledge Graph (KG) - the "map." It contains only four node types we finalized in Phase 1: Macro-skill, Micro-skill, Knowledge, and Task Format. Edges such as MEASURES, REQUIRES, PART_OF, SUPPORTS, and ENABLES explain how they connect. (Ontology = blueprint; KG = blueprint + data.) 
+* Item Bank - every question in practice tests is tagged to the KG via a Q-matrix (e.g., this TF/NG item MEASURES the micro-skill "Recognizing paraphrase" and targets AWL Sublist 1 vocabulary).
+* Learner Model - a running estimate of mastery by node (probabilities for micro-skills/knowledge) updated from each response using standard models (Knowledge Tracing).
+* Routing Engine - reads the graph + your mastery, then chooses the next best activity (another test section, or a short focused lesson) by following REQUIRES/SUPPORTS/ENABLES edges. 
+* Event Tracker - every click/submit is logged as Learning Events (Section → Task → Question) to drive mastery updates and analytics.
+Example:
+* Question from Item Bank: Student answers a reading question about global warming
+* Tagged to Knowledge Graph: Question measures "Main Ideas" and "Paraphrasing" skills
+* Student Response: System records student got 80% on main ideas but only 40% on paraphrasing
+* Learner Model: Updates the student's skill profile
+* Routing Engine: Detects weak paraphrasing skill → recommends synonym exercises next
+
+
+Executive Summary
+Where we are
+You reviewed and finalized the node types (A brief overview of KG & Ontology review)
+* You approved Macro-skill (renamed from Skill), Micro-skill, Knowledge, and Task Format
+* You removed Competency, Strategy, and Misconception to keep the model measurable and practical for Vietnamese learners preparing for IELTS/TOEIC/HSK
+What Phase 2 covers.
+In Phase 2, you will verify the relationships (the "arrows") that connect those four node types. This guide explains what each relationship means, how to check correctness, which connections are allowed, and how to label/feedback using a ready-to-use template.
+Outcome
+A clean, reliable map of how Macro-skills, Micro-skills, Knowledge, and Task Formats connect-so the adaptive engine can measure, sequence, and remediate learning accurately. (The R4 draft marked "Relationship Constraints: TBD"; your work now fills this gap - R4 Domain model (Knowledge Graph Based)
+
+Notation Fix
+Type chips (visible to SMEs in docs, sheets, and screens)
+Type (Phase-1 approved)Human-readable chipExample displayUnderlying code (unchanged)Macro-skill[MAC][MAC] IELTS ReadingSK.IE.RMicro-skill[MiS][MiS] Recognizing paraphraseMS.R.PARAKnowledge (Lexical/Grammar/Pron.)[KN][KN] AWL - Sublist 1LE.IE.AWL.S1, GR.*, PR.*Task Format[TF][TF] True/False/Not GivenRule of thumb for all deliverables:
+Write nodes as [Chip] Name (Code).
+Example: [MiS] Recognizing paraphrase (MS.R.PARA) or [TF] Summary Completion (T.IE.R.SUM).
+This removes the "MS vs MS" ambiguity without touching any R4 codes
+
+Introduction Relationship (Why Relationships Matter) 
+* Relationships are the labeled connections (arrows) that tell the system how nodes affect each other
+o e.g., "Skimming for gist" (Micro-skill) is PART_OF "IELTS Reading" (Macro-skill) or "TF/NG" (Task Format) MEASURES "Recognizing paraphrase" (Micro-skill).
+o In our ontology→KG (knowledge graph) approach, the ontology defines allowed relationship types; the KG stores actual instances of these relationship types. 
+* Nodes vs. Relationships:
+o Nodes = concepts (Macro-skills, Micro-skills, Knowledge, Task Formats).
+o Relationships = the arrows (e.g., MEASURES, REQUIRES) that explain how nodes connect and let the system assess → estimate mastery → route the next best step
+* Your input is critical because small relationship errors (e.g., wrong direction) lead to wrong measurements and poor recommendations.
+* Your deliverable: a completed SME Labeling Template (Section 5) + notes on constraints/edge cases you found.
+
+Core Relationship Types with Real Examples
+Below are the relationship types we will use with the four approved node types only. Simple definitions first, then examples (valid and counter-examples).
+Where useful, we mention how a removed type would have appeared in earlier drafts (for context only).
+Legend: MS = Micro-skill, MS.R.* = Reading micro-skills; LE.* = Knowledge-Lexical; GR.* = Knowledge-Grammar; PR.* = Knowledge-Pronunciation; SK.IE.R = Macro-skill IELTS Reading; T.IE.R.* = Reading Task Formats. IDs and names align with Phase-1/R4 examples where available. 
+ PART_OF - hierarchy
+* Definition: Source is a part/child of target (one way).
+* Valid:
+o [MiS] Skimming for gist → [MAC] IELTS Reading. (MS.R.SKIM → SK.IE.R) 
+o [TF] Matching Headings → [MAC] IELTS Reading. (T.IE.R.MHD → SK.IE.R) 
+o [KN] AWL Sublist 1 → [KN] AWL. (LE.IE.AWL.S1 → LE.IE.AWL) 
+* Invalid (common traps):
+o [TF] TF/NG PART_OF [KN] AWL ✗ (task formats are not parts of vocab lists).
+o [KN] AWL PART_OF [MAC] Reading ✗ (vocabulary is cross-skill; use SUPPORTS sparingly).
+REQUIRES - prerequisite
+* Definition: To do source well, learners need target first. The relationships between the nodes should form a Directed Acyclic Graph (DAG).
+
+* Valid:
+o [MiS] Recognizing paraphrase → [KN] Synonyms/Antonyms. (MS.R.PARA → LE.IE.SYNONYM) 
+o [MiS] Lexical inference → [KN] AWL S1 and → [KN] Word formation (prefix/suffix). (MS.R.INFER → LE.IE.AWL.S1; → LE.IE.PREFIX) 
+o [KN] Word formation → [KN] AWL (Academic Word List base). (LE.IE.PREFIX → LE.IE.AWL) 
+* Invalid:
+o [TF] TF/NG REQUIRES [MiS] Paraphrase ✗ (tasks measure, they don't require).
+o [KN] AWL S1 REQUIRES [MiS] Inference ✗ (knowledge shouldn't require a skill).
+MEASURES - assessment mapping
+* Definition: A Task Format is designed to collect evidence of the target.
+* Valid:
+o [TF] TF/NG → [MiS] Recognizing paraphrase. (T.IE.R.TFNG → MS.R.PARA; TF/NG) 
+o [TF] Matching Headings → [MiS] Skimming for gist. (T.IE.R.MHD → MS.R.SKIM) 
+o [TF] Summary/Sentence Completion → [MiS] Lexical inference and/or → [KN] AWL S1. (T.IE.R.SUM / T.IE.R.SNT → MS/KN) 
+* Invalid:
+o [MiS] Skimming → MEASURES → [TF] Matching Headings ✗ (direction reversed).
+o [TF] TF/NG → MEASURES → [MAC] Reading ✗ (too broad; measure micro-skills/knowledge, not macro-skills).
+SUPPORTS  - helps performance (soft link)
+* Definition: Knowledge that boosts a skill, but isn't a hard prerequisite.
+* Valid:
+o [KN] AWL → SUPPORTS → [MiS] Lexical inference. 
+o [KN] Synonyms → SUPPORTS → [MiS] Paraphrase. 
+* Invalid:
+o [MiS] Skimming → SUPPORTS → [TF] Matching Headings ✗ (use ENABLES for skill→task).
+RELATED_TO - near-equivalent knowledge (for substitution)
+* Definition: Two Knowledge nodes are close enough in content that one can stand in for the other for practice (or, with SME approval, for assessment equivalence).
+* Allowed: [KN] ↔ [KN], symmetric, non-transitive; optional property: substitution_scope = practice | assessment_equivalent and optional similarity_score.
+* Examples (✓): Vocabulary: Weather ↔ Climate; AWL S1 ↔ AWL S2 (practice variety).
+* Invalid (✗): across types (e.g., Task ↔ Knowledge), or between very different knowledge kinds (e.g., AWL S1 ↔ Prefix/Suffix).
+
+Demo IELTS Reading - AWL Sublist 1
+Nodes (with chips + codes)
+* [MAC] IELTS Reading (SK.IE.R) - IELTS reading macro-skill, 40Qs/60'.
+* [MiS] Skimming for gist (MS.R.SKIM) - gist per paragraph.
+* [MiS] Recognizing paraphrase (MS.R.PARA) - meaning beyond keywords.
+* [MiS] Lexical inference (MS.R.INFER) - infer word meaning from context.
+* [KN] AWL (LE.IE.AWL) - Academic Word List (families, e.g., analyze, concept, structure).
+* [KN] AWL - Sublist 1 (LE.IE.AWL.S1) - high-frequency academic items; common gap for VN learners.
+* [KN] Synonyms/Antonyms (LE.IE.SYNONYM) - lexical equivalence/contrast.
+* [KN] Word formation: prefix/suffix (LE.IE.PREFIX) - morphology for inference.
+* KN] Topic: Weather (LE.IE.TOPIC.WEATHER) ↔ [KN] Topic: Climate (LE.IE.TOPIC.CLIMATE) (children of [KN] Topic: Environment if present).
+* [TF] Summary Completion (T.IE.R.SUM) - fill summary with words from text.
+* [TF] Sentence Completion (T.IE.R.SNT) - fill missing words in sentences.
+* [TF] Matching Headings (T.IE.R.MHD) - heading per paragraph; tests gist.
+* [TF] True/False/Not Given (T.IE.R.TFNG) - compare statements vs text;
+Relationships
+* PART_OF:
+o [MiS] SKIM → [MAC] Reading; [MiS] PARA → [MAC] Reading; [MiS] INFER → [MAC] Reading.
+o [TF] SUM/SNT/MHD/TFNG → [MAC] Reading.
+o [KN] AWL.S1 → [KN] AWL.
+* REQUIRES:
+o [MiS] PARA → [KN] Synonyms.
+o [MiS] INFER → [KN] AWL.S1; [MiS] INFER → [KN] Prefix/Suffix.
+* SUPPORTS:
+o [KN] AWL → [MiS] INFER; [KN] Synonyms → [MiS] PARA.
+* MEASURES:
+o [TF] TFNG → [MiS] PARA.
+o [TF] MHD → [MiS] SKIM.
+o [TF] SUM → [MiS] INFER (primary) and → [KN] AWL.S1 (secondary).
+o [TF] SNT → [KN] AWL.S1.
+* ENABLES:
+o [MiS] SKIM → [MiS] PARA.
+o [MiS] PARA → [TF] TFNG.
+o [KN] Prefix/Suffix → [MiS] INFER.
+* RELATED_TO (new)
+o [KN] Topic: Weather ↔ [KN] Topic: Climate (for practice substitution).
+Sample Map
+
+Why this matters for VN learners: Many students over-rely on keyword matching. These edges let the product measure paraphrase & gist with TF/NG and M-Headings, and route remediation to Synonyms/AWL/Prefixes
+How the product turns your labels into an adaptive path (IELTS Test Practice)
+* Item tagging (Q-matrix) ↔ KG: Every question is mapped to the nodes it MEASURES (never macro-skills). Example: a TF/NG item "The car was manufactured in 1998." is tagged as [TF] TF/NG → [MiS] Paraphrase
+* Learning events: Each response is logged (Session → Task → Question) to update mastery
+* Learner model update: From item outcomes, the model updates probabilities for the measured [MiS]/[KN] nodes
+* Router uses relationships:
+o Low [MiS] Paraphrase? Check REQUIRES → [KN] Synonyms; if weak, teach a short Synonym lesson, then re-test with TF/NG.
+o Weak [MiS] Inference with low [KN] Prefix/Suffix? Teach morphology, then Sentence/ Summary items to re-measure.
+o Weak [MiS] Skim? Focus Matching Headings at medium difficulty.
+* Mini-path (20-30'): Teach → practice → quick re-test, then escalate difficulty if mastery improves. (Design intent in S1 & R4.) 
+
+ Relationship constraints (matrix)
+Goal: prevent illogical links and keep direction consistent
+RelationshipSource → TargetDirectionCardinalityMandatory?Transitive?DAG needed?ExamplesPART_OF[MiS] → [MAC]child→parent1→1 (each [MiS] has exactly one [MAC])YesNoN/ASkimming → IELTS Reading[TF] → [MAC]child→parent1→1 (each [TF] has exactly one [MAC])YesNoN/ATF/NG → IELTS Reading[KN] → [KN]child→parentmany→1OptionalYes (within KN taxonomy)N/AAWL S1 → AWLREQUIRES[MiS] → [KN]one-way (advanced→foundational)many↔manyOptionalYesYes (no cycles)Paraphrase → Synonyms; Inference → AWL S1; → Prefix/Suffix[MiS] → [MiS]one-waymany↔manyOptionalYes (limit chain depth ≤2)YesSkimming → Paraphrase (if justified)[KN] → [KN]one-waymany↔manyOptionalYes (limit ≤3)YesPrefix/Suffix → AWL (base)MEASURES[TF] → [MiS]/[KN]one-waymany↔manyOptionalNoN/ATF/NG → Paraphrase; Sentence → AWL S1SUPPORTS[KN] → [MiS]/[MAC]one-waymany↔manyOptionalNoN/AAWL → Inference[KN] → [MiS]one-waymany↔manyOptionalNoN/APrefix/Suffix → InferenceRELATED_TO (new)[KN] ↔ [KN]symmetricmany↔manyOptionalNoN/AWeather ↔ Climate; AWL S1 ↔ AWL S2 (practice)Plain-language rules you can check quickly
+* Every [MiS] and [TF] must have exactly one PART_OF → [MAC].
+* MEASURES starts only from [TF] and ends at [MiS]/[KN] (never [MAC]).
+* REQUIRES flows from advanced → foundational; no cycles (the REQUIRES subgraph is a DAG).
+* REQUIRES limits: MiS chains ≤2, KN chains ≤3.
+* SUPPORTS starts from [KN]; ENABLES starts from [MiS] (or [KN] to [MiS]).
+* RELATED_TO is Knowledge↔Knowledge only, symmetric, non-transitive; default substitution_scope = practice.
+
+Common Violations & Fixes
+* Task REQUIRES Skill (✗) → Use MEASURES.
+* Knowledge PART_OF Macro-skill (✗) → Use SUPPORTS to [MiS]/[MAC] if needed.
+* MEASURES to Macro-skill (✗) → Point to [MiS]/[KN].
+* REQUIRES cycle (✗): Paraphrase → Skim and Skim → Paraphrase → break the loop (keep one REQUIRES; convert the other to ENABLES).
+* RELATED_TO across types (✗): Task ↔ Knowledge → reject; use MEASURES or other appropriate link.
+DAG Check
+* From any node with REQUIRES, follow arrows forward; you must not be able to return to the start.
+* Try to list a linear order for prerequisites (A → B → C). Any arrow that breaks this order is a cycle.
+* If two nodes "depend on each other," keep one REQUIRES, convert the reverse to ENABLES/SUPPORTS.
+Allowed vs Disallowed mini-maps
+Allowed (✓)
+[KN] AWL →SUPPORTS→ [MiS] Inference
+[MiS] Inference →REQUIRES→ [KN] AWL.S1
+[TF] Sentence →MEASURES→ [KN] AWL.S1
+[KN] Weather ─RELATED_TO─ [KN] Climate
+Disallowed (✗)
+[TF] TF/NG →REQUIRES→ [MiS] Paraphrase  (use MEASURES)
+[KN] AWL →PART_OF→ [MAC] Reading       (use SUPPORTS if needed)
+[MiS] Skim →SUPPORTS→ [TF] MHD         (use ENABLES)
+A →REQUIRES→ B →REQUIRES→ A            (cycle)
+
+SME labeling template 
+How to fill:
+* Always paste nodes as [Chip] Name (Code) (e.g., [TF] TF/NG (T.IE.R.TFNG)).
+* Use the matrix in https://prepvn.atlassian.net/wiki/spaces/ADS/pages/edit-v2/1117683720#Relationship-constraints-(matrix) for Constraint Check.
+* If "Needs revision/Reject," propose the corrected relationship/direction in Suggested Changes.
+Source NodeRelationshipTarget NodeCheckStatusConf.NotesSuggested Changes[MiS] Paraphrase (MS.R.PARA)REQUIRES[KN] Synonyms (LE.IE.SYNONYM)✓ApproveHighVN learners rely on keywords → need synonym bank.-[TF] TF/NG (T.IE.R.TFNG)MEASURES[MiS] Paraphrase (MS.R.PARA)✓ApproveHighMatches R4 TF/NG intent (p.17).- [TF] TF/NG (T.IE.R.TFNG)MEASURES[MAC] Reading (SK.IE.R)✗RejectHighTasks measure [MiS]/[KN], not [MAC].Use MEASURES → [MiS] Paraphrase[KN] AWL (LE.IE.AWL)PART_OF[MAC] Reading (SK.IE.R)✗RejectHighCross-skill knowledge is not a child of a macro-skill.Optional: SUPPORTS → [MiS] Inference[MiS] Skim (MS.R.SKIM)ENABLES[MiS] Paraphrase (MS.R.PARA)✓ApproveMediumGist helps paraphrase.-[TF] Summary (T.IE.R.SUM)MEASURES[MiS] Inference (MS.R.INFER)✓ApproveMediumSummary typically checks inference with AWL context.-[KN] Vocab: Weather (LE.IE.TOPIC.WEATHER)RELATED_TO[KN] Vocab: Climate (LE.IE.TOPIC.CLIMATE)✓ KN↔KN; symmetric; non-transitiveApproveMediumTopics co-occur in IELTS passages; good for practice varietysubstitution_scope=practice[TF] TF/NG (T.IE.R.TFNG)RELATED_TO[KN] AWL.S1✗ (Task↔KN not allowed)RejectHighUse MEASURES for Task→KNReplace with MEASURES[KN] AWL.S1RELATED_TO[KN] AWL.S2✓ KN↔KNNeeds revisionMediumSimilar lists, but not identical; not assessment-equivalent by defaultSet substitution_scope=practice
+Validation Checklists
+A. Naming/Notation
+* Every node is written as [Chip] Name (Code).
+* [MAC] only for Macro-skills; [MiS] only for Micro-skills (no "MS" ambiguity).
+B. Relationship Logic
+* Each [MiS]/[TF] has 1 PART_OF → [MAC].
+* MEASURES = [TF] → [MiS]/[KN] only.
+* REQUIRES is DAG (no cycles); depth caps respected (MiS ≤2; KN ≤3).
+* SUPPORTS starts from [KN]; ENABLES from [MiS] (or [KN]→[MiS]).
+* RELATED_TO is [KN]↔[KN], symmetric, non-transitive; substitution_scope noted.
+* No duplicate inverse edges or redundant patterns.
+
+Example Completed Review (excerpt from the AWL-S1 demo)
+Approvals
+* [TF] MHD →MEASURES→ [MiS] Skim - "Heading choice tests gist." Confidence: High.
+* [MiS] Inference →REQUIRES→ [KN] Prefix/Suffix - "Morphology needed for guessing." Confidence: Medium.
+Rejections with fixes
+* [TF] TF/NG →MEASURES→ [MAC] Reading - Reject (too broad). → Fix: MEASURES → [MiS] Paraphrase.
+* [KN] AWL →PART_OF→ [MAC] Reading - Reject (cross-skill). → Fix: optional SUPPORTS → [MiS] Inference.
+Needs revision
+* [MiS] Skim →REQUIRES→ [MiS] Paraphrase - Needs revision; creates cycle with the proposed Paraphrase →REQUIRES→ Skim. → Keep one REQUIRES; convert the other to ENABLES.
+RELATED_TO
+* [KN] Weather ↔ [KN] Climate - Approve with substitution_scope=practice (not assessment-equivalent unless SMEs agree).
+
+FAQ 
+* Q: Do we need to rename codes (e.g., MS.*)?
+A: No. Keep codes as in R4 (SK.*, MS.*, LE.*, GR.*, PR.*, T.*). This guide changes visible chips only (Macro-skill = [MAC], Micro-skill = [MiS]). R4 lists confirm these code families. 
+* Q: Can I still write "MS" in free text?
+A: Avoid. Use [MAC] for Macro-skills and [MiS] for Micro-skills in all shared docs to prevent ambiguity.
+* Q: What if a relationship is missing or direction feels wrong?
+A: Add it in the template with rationale and real IELTS format references . 
+* Q: How does this naming affect the adaptive engine?
+A: It doesn't. The Router reads the same MEASURES/REQUIRES/... edges; the chips just make SME review unambiguous.
+* Q: Why not keep Strategy/Misconception?
+A: Phase-1 decision: hard to observe/measure reliably; we model only observable 4 types. Use SUPPORTS/ENABLES links (from Knowledge / Micro-skills) to cover pedagogy. 
+
+One-page "Why this path?" story (shows relationships at work)
+Mai finishes an IELTS Reading practice with TF/NG, Matching Headings, Summary, Sentence Completion:
+Misses many TF/NG → low [MiS] Paraphrase → REQUIRES [KN] Synonyms → teach Synonyms (7') → re-test TF/NG (4 items).
+Also weak [MiS] Inference with low [KN] Prefix/Suffix → teach morphology (5') → Sentence Completion (4 items).
+The Router chooses these steps strictly from MEASURES and REQUIRES/ENABLES edges above;

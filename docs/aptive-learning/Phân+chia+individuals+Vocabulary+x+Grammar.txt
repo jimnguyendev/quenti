@@ -1,0 +1,667 @@
+﻿Phân chia individuals Vocabulary x Grammar
+* https://chat.google.com/room/AAQAKe4EknA/JknI8UVIEA4/fW-afZLS1Fw?cls=10
+* S2. Ontology Enrichment & Relationship Definition
+Understanding the Problem
+The Grammar Challenge
+Issue #1: Solution 1 - The C2 Gap
+* Current CEFR-based classification (from Cambridge) shows clear grammar topics up to C1
+* At C2 level, there are no new grammatical structures to learn
+* This creates the impression that C2 learners have "nothing to learn"
+Issue #2: Solution 2 - Overlap Between Levels
+* Text-level grammar (like discourse markers) can function at both the sentence-level and the text-level
+* Forcing these into a single category creates artificial divisions
+* Example: "However" can connect ideas within a sentence OR between paragraphs
+The Vocabulary Challenge
+Approach A: Topic-Based Organization
+* ✅ Advantages: Compatible with current Task Formats, relatively easy to implement
+* ❌ Disadvantages: Never-ending list of topics, continuous updates needed, different topic sets for IELTS/TOEIC/PrepTalk
+Approach B: Frequency-Based Organization
+* ✅ Advantages: Works across all course types, stable over time, prioritizes the most useful words
+* ❌ Disadvantages: Doesn't align with the current Task Format development direction
+The Core Question
+How can we organize Grammar and Vocabulary to:
+* Support effective adaptive learning?
+* Work across multiple test formats (IELTS, TOEIC)?
+* Remain maintainable over time?
+* Be pedagogically sound?
+* Enable sophisticated personalization?
+
+The Solution: Multi-Dimensional Classification
+Core Concept
+Instead of forcing content into single categories, we use multiple independent dimensions that work together.
+Think of it like organizing a library:
+- Single dimension = Only shelf location (like traditional Dewey Decimal)
+- Multi-dimensional = Shelf location + genre tags + reading level + topic tags + language
+
+The same book appears in multiple search results without duplication.
+How It Works
+Every piece of content has:
+1. Primary Classification (where it "lives" in the main structure)
+o For Grammar: CEFR Level
+o For Vocabulary: Frequency Band
+2. Secondary Classifications (metadata tags for filtering)
+o Multiple independent attributes
+o Can have many values simultaneously
+o Used for search, filtering, and personalization
+3. Relationships (connections to other content)
+o Follow R4 Domain model (Knowledge Graph Based)
+Why This Solves Our Problems
+For Grammar:
+* C2 gap → We track sophistication dimensions (variety, appropriateness, nuance)
+* Overlap → Same discourse marker can have multiple tags (sentence-level AND text-level)
+For Vocabulary:
+* Frequency provides a stable backbone
+* Topics provide contextual grouping
+* Same word can appear in multiple topics (e.g., "analyze" in Education AND Business)
+For Maintenance:
+* Core structure (CEFR, frequency) changes rarely
+* Topic tags can be added/updated easily
+* No restructuring needed for new content
+Why This Solves Our Problems
+For Grammar:
+* C2 gap → We track sophistication dimensions (variety, appropriateness, nuance)
+* Overlap → Same discourse marker can have multiple tags (sentence-level AND text-level)
+For Vocabulary:
+* Frequency provides a stable backbone
+* Topics provide contextual grouping
+* Same word can appear in multiple topics (e.g., "analyze" in Education AND Business)
+For Maintenance:
+* Core structure (CEFR, frequency) changes rarely
+* Topic tags can be added/updated easily
+* No restructuring needed for new content
+
+Grammar Organization Framework
+Primary Dimension: Enhanced CEFR Levels
+We use CEFR as the main navigation structure, but we have extended:
+Levels:
+* A1, A1+, A2, A2+, B1, B1+, B2, B2+, C1, C1+, C2, C2+
+Why the "+" levels?
+* Provides finer granularity for adaptive learning
+* Allows intermediate checkpoints
+* Supported by CEFR Companion Volume 2020 (https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4)
+
+How C2+ works:
+* Focus shifts from "what structures exist" to "how sophisticatedly they're used"
+* We track: variety of usage, pragmatic appropriateness, stylistic flexibility, discourse competence
+Secondary Dimensions (Metadata Tags)
+Every grammar topic gets tagged with:
+Dimension 1: Linguistic Type
+Describes the structural level where grammar operates:
+* Morphological: Word-level (prefixes, suffixes, inflections). Example: "un-happy", "walk-ed"
+* Syntactic: Sentence-level structure. Example: Word order, clause structure
+* Lexico-Grammatical: Interface between words and grammar. Example: Phrasal verbs, collocations, fixed expressions
+* Discourse: Text-level organization. Example: Cohesion devices, information flow
+Dimension 2: Functional Category (from Systemic Functional Linguistics)
+Describes what the grammar DOES:
+* Ideational: Represents experiences and ideas. Example: Active vs. passive voice (focuses on who does what)
+* Interpersonal: Manages social interaction. Example: Modal verbs (politeness, permission, obligation)
+* Textual: Organizes and structures information. Example: Discourse markers (however, therefore, in addition)
+Additional Metadata:
+* Register: formal, academic, neutral, informal
+* Test Relevance: IELTS_Writing, IELTS_Speaking, TOEIC_Reading, etc.
+* Skills Application: Reading, Writing, Speaking, Listening
+* Complexity Score: 0-10 (for adaptive sequencing)
+Handling the C2 Gap
+Instead of asking: "What new grammar does C2 introduce?"
+We ask: "How do C2 users employ grammar differently?"
+C2 Sophistication Dimensions:
+* Discourse Marker Sophistication
+o A2-B1: Simple connectors (and, but, because)
+o B2-C1: Complex connectors (however, nevertheless, furthermore)
+o C2-C2+: Varied, contextually appropriate, subtle nuance (notwithstanding, albeit, insofar as)
+* Grammatical Metaphor
+o B1: "The team worked hard and succeeded"
+o C1: "The team's hard work led to success"
+o C2: "Success stemmed from dedicated teamwork"
+* Modal Nuance
+o B1: "You must do this" / "You should do this"
+o C1: "It would be advisable to..." / "One might consider..."
+o C2: "It behooves one to..." / Context-appropriate modal shading
+* Pragmatic Appropriateness
+o Knowing WHEN to use formal vs. informal
+o Register shifting within a text
+o Cultural and contextual sensitivity
+AspectApproach 1 (CEFR-based)Approach 2 (Linguistic Levels)SolutionPrimary OrganizationCEFR Levels (A1→C2) from CambridgeLinguistic Levels (Lexico → Sentence → Text)CEFR Levels ENHANCED (A1→A1+→A2→...→C2+)SourceCambridge English Grammar ProfileSystemic Functional LinguisticsCambridge EGP + SFL + CEFR Companion 2020Strengths* Clear progression
+* Familiar to teachers
+* Research-backed* Linguistically principled
+* Covers text-level grammar
+* No artificial level gaps* Clear CEFR progression
+* Linguistically principled
+* Research-backed
+* Covers all levels A1→C2+C2 Gap ProblemC2 has NO grammar topics "Nothing to learn at C2"✅ Text-level grammar applies to C2C2+ sophistication dimensions
+* Variety of usage
+* Pragmatic appropriateness
+* Stylistic flexibilityOverlap ProblemForces choice:
+Discourse markers = sentence OR text?Still have overlaps: Markers work at multiple levelsMulti-dimensional tags
+* Same item tagged with:
+o Linguistic Type
+o Functional Category
+o Multiple contextsExample: "however"Must choose ONE level → Information lossMust choose ONE type → Information lossBoth dimensions captured:
+* CEFR: B1
+* Linguistic: Discourse
+* Contexts: sentence + text
+* Function: TextualMaintenanceEasy (well-established)Complex (less familiar)Best of both:
+* CEFR = familiar primary
+* Linguistic tags = properties
+* Easy updatesTest CompatibilityIELTS/TOEIC alignedNot directly alignedCEFR + test relevance tagsTeacher UsabilityVery familiarRequires trainingFamiliar CEFR + hidden complexityAdaptive Learning* Limited granularity (6-8 levels only)Unclear progression* 12 levels (with plus)
+* Multiple dimensions
+* Rich relationshipsExample: "Passive Voice"
+Approach 1 (CEFR-based):
+Passive Voice
+├── Level: B1
+└── That's it.
+
+Problems:
+- What about C1 sophistication?
+- Type of grammar? (Syntactic? Discourse?)
+- Register? (Formal? Academic?)
+Approach 2 (Linguistic Levels):
+Passive Voice
+├── Type: Sentence-level Grammar
+└── That's it.
+
+Problems:
+- What CEFR level?
+- When to teach?
+- Progression path?
+Solution
+Passive Voice
+│
+├── PRIMARY: CEFR Level = B1 (introduction)
+│   └── Mastery expected: B2
+│
+├── SECONDARY (Properties):
+│   ├── Linguistic Type: Syntactic
+│   ├── Functional Categories: Ideational + Textual
+│   ├── Register: formal, academic, neutral
+│   ├── Test Relevance: IELTS_Writing_Task1, IELTS_Reading
+│   └── Skills: Writing, Reading
+│
+├── SOPHISTICATION PROGRESSION:
+│   ├── B1: Basic passive (be + past participle)
+│   ├── B1+: Different tenses
+│   ├── B2: Passive with modals
+│   ├── C1: Complex structures
+│   └── C2: Pragmatic appropriateness
+│
+└── RELATIONSHIPS:
+    ├── Prerequisites: Simple Present, Past Participle
+    └── Enables: Passive Modals, Reporting Structures
+
+Result: COMPLETE information, no forced choices, clear progression
+Key Advantages of Our Solution
+Solves C2 Gap:
+Old Problem: "C2 has no grammar to learn"
+
+Our Solution:
+C2 Level Focus:
+├── Discourse Marker Sophistication
+│   ├── B1: Simple (and, but, because)
+│   ├── B2: Complex (however, nevertheless)
+│   └── C2: Varied, nuanced, appropriate
+│
+├── Grammatical Metaphor
+│   ├── B1: "The team worked hard and succeeded"
+│   ├── C1: "The team's hard work led to success"
+│   └── C2: "Success stemmed from dedicated teamwork"
+│
+├── Modal Nuance
+│   ├── B1: "You should do this"
+│   ├── C1: "It would be advisable to..."
+│   └── C2: Context-appropriate modal shading
+│
+└── Pragmatic Appropriateness
+    └── Knowing WHEN to use each structure
+
+C2+ Level: Track sophistication, not just structure existence
+Eliminates Overlap
+Old Problem: "However" belongs to sentence-level OR text-level?
+
+Our Solution:
+"however" entry:
+├── CEFR: B1 (when to introduce)
+├── Linguistic Type: Discourse (what it is)
+├── Contexts: [sentence_internal, sentence_connector, paragraph_connector]
+├── Functional: Textual (what it does)
+└── Examples for ALL contexts
+
+No forced choice → Keep all information
+Enables Rich Adaptive Learning
+Old Approaches: Limited dimensions for adaptation
+
+Our Solution:
+├── CEFR dimension: 12 levels (A1 to C2+)
+├── Linguistic dimension: 4 types
+├── Functional dimension: 3 categories
+├── Register dimension: 5 levels
+├── Test relevance: Multiple test types
+├── Prerequisite relationships: Clear dependencies
+└── Sophistication metrics: Trackable progression
+
+= Multiple ways to adapt content to learner needs
+
+Vocabulary Organization Framework
+Primary Dimension: Frequency Bands
+Based on the BNC/COCA (British National Corpus / Corpus of Contemporary American English):
+Frequency Bands:
+* 1K: First 1,000 most frequent word families (covers 65-80% of texts)
+* 2K: Second 1,000 (total coverage ~85%)
+* 3K: Third 1,000 (total coverage ~90%)
+* 4K-5K: Fourth and fifth 1,000
+* Academic: Academic Word List (570 word families common in academic texts)
+* Low Frequency: Less common, specialized vocabulary
+Why frequency works:
+* Empirically derived from billions of words
+* Stable across time (decades)
+* 81% overlap between British and American English
+Mapping to CEFR: Research shows strong correlation:
+* 1K → A1-A2
+* 2K → A2-B1
+* 3K → B1-B2
+* Academic + 4K-5K → B2-C2
+Secondary Dimension: Thematic Domains
+NOT Semantic Categories (which impair learning)
+YES Thematic Domains (which enhance learning)
+10 Core Thematic Domains:
+1. Education
+o Formal education, learning processes, academic life
+o Examples: curriculum, assignment, graduate, semester
+2. Health & Wellbeing
+o Physical health, mental health, medical topics
+o Examples: diagnosis, treatment, symptom, therapeutic
+3. Business & Work
+o Professional settings, economics, workplace
+o Examples: negotiate, stakeholder, revenue, entrepreneur
+4. Technology & Innovation
+o Digital technology, science, innovation
+o Examples: algorithm, interface, innovative, data
+5. Environment & Sustainability
+o Nature, climate, conservation, ecology
+o Examples: ecosystem, renewable, emission, biodiversity
+6. Culture & Society
+o Arts, media, social structures, traditions
+o Examples: heritage, community, diversity, identity
+7. Social Issues
+o Social problems, policy, governance
+o Examples: inequality, poverty, legislation, welfare
+8. Science & Research
+o Scientific methods, research, discoveries
+o Examples: hypothesis, methodology, empirical, variable
+9. Personal Development
+o Self-improvement, relationships, life skills
+o Examples: resilience, mindfulness, motivation, goal
+10. Daily Life
+o Everyday activities, routines, practical matters
+o Examples: commute, household, routine, budget
+Key Principle: Words can belong to MULTIPLE domains.
+Additional Metadata for Vocabulary
+Every vocabulary item includes:
+Basic Information:
+* Word/Phrase: The lexical item
+* Part of Speech: noun, verb, adjective, adverb, etc.
+* Frequency Rank: Specific position in BNC/COCA (e.g., 1,847)
+* CEFR Level: Mapped from frequency + complexity
+Thematic Classification:
+* Thematic Domains: 1-5 tags (Education, Business, etc.)
+* Register: informal, neutral, formal, academic, technical
+* Tier Classification:
+o Tier 1: High-frequency, everyday words
+o Tier 2: Academic/sophisticated general words (PRIORITY for test prep)
+o Tier 3: Domain-specific technical terms
+Test Preparation:
+* Test Relevance: IELTS_Writing, IELTS_Speaking_Part3, TOEIC_Reading, etc.
+* Test Priority: high, medium, low
+* Common Test Context: Where/how it typically appears in exams
+Linguistic Features:
+* Word Family: accomplish, accomplishment, accomplished, accomplishing
+* Strong Collocations: Common word partnerships (accomplish + goal/task/mission)
+* Synonyms: Related vocabulary for comparison
+* Common Contexts: Typical usage patterns
+Learning Support:
+* Difficulty Score: 0-10 (based on length, abstractness, usage complexity)
+* Productive Priority: Should learners produce this word? (speaking/writing)
+* Receptive Priority: Should learners recognize this word? (reading/listening)
+Why Topic-Based PLUS Frequency Works
+The Hybrid Advantage:
+1. Frequency backbone provides:
+o Systematic progression
+o Clear priorities
+o Stable foundation
+o Research validation
+2. Thematic tagging provides:
+o Contextual learning
+o Schema activation
+o Test format compatibility
+o Real-world relevance
+3. Together they enable:
+o "Show me B1-level Business vocabulary"
+o "Next words to learn based on my IELTS Writing needs"
+o "High-frequency words in Environment topics"
+o Systematic progression WITH contextual learning
+Working Example: "accomplish"
+Vocabulary Item: "accomplish"
+
+Primary Classification:
+- Frequency Band: 2K
+- Frequency Rank: 1,847 (BNC/COCA)
+- CEFR Level: B1
+
+Thematic Domains: (Multi-valued)
+- Education
+- Business
+- Personal Development
+
+Linguistic Information:
+- Part of Speech: verb
+- Word Family: 
+  - accomplish (verb, B1)
+  - accomplishment (noun, B1)
+  - accomplished (adjective, B2)
+  - accomplishing (gerund, B1)
+
+- Strong Collocations:
+  - accomplish a goal
+  - accomplish a task
+  - accomplish a mission
+  - accomplish an objective
+
+- Synonyms (for comparison):
+  - achieve (1K, A2) [more common]
+  - complete (1K, A2) [more common]
+  - fulfill (3K, B2) [less common, more formal]
+  - attain (4K, C1) [formal]
+
+Test Preparation:
+- Test Relevance: IELTS_Writing, IELTS_Speaking_Part3
+- Test Priority: high
+- Common Context: "Discussing goals and achievements"
+
+Learning Metadata:
+- Register: formal, neutral
+- Tier: Tier 2 (Academic/sophisticated general)
+- Difficulty Score: 5.2/10
+- Productive Priority: HIGH (students should use this)
+- Receptive Priority: HIGH (students should recognize this)
+
+Content:
+- Definition: "to succeed in doing or completing something"
+- Example Sentences:
+  1. "She accomplished her goals through hard work and determination."
+  2. "The team accomplished the project ahead of schedule."
+  3. "Many students find it difficult to accomplish everything on their to-do list."
+
+- Usage Notes:
+  - More formal than "do" or "finish"
+  - Implies success and completion
+  - Common in academic and professional contexts
+  - Often used with abstract nouns (goals, aims, objectives)
+
+Prerequisites:
+- Basic goal-related vocabulary (goal, aim, target) - A2
+- Understanding of success/completion concepts - A2
+
+Enables:
+- More sophisticated discussion of achievements
+- Academic writing about results
+- Professional communication
+Handling Polysemy: Multiple Meanings at Different CEFR Levels
+The Problem: A single word form can have multiple meanings with drastically different difficulty levels.
+Example: "run"
+* "run fast" → A1 (basic physical movement)
+* "run a company" → B1 (manage/operate)
+* "run for office" → B2 (campaign/compete)
+* "the play ran for 6 months" → B2+ (continue/last)
+* "run into problems" → B1 (encounter)
+* "run out of time" → A2 (exhaust supply)
+If we classify "run" as A1, learners will be confused when they encounter B2 meanings.
+If we classify it as B2, we're withholding a critical A1 word.
+=> Approach: Sense-Based Vocabulary Modeling 
+https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1430060/full
+Instead of treating "run" as a single entry, create separate sense entries for each distinct meaning, linked through a polysemy structure.
+Three-Tier Architecture:
+1. WORD FORM (Lemma Level)
+   ↓ has multiple
+2. WORD SENSES (Meaning Level) ← WHERE CEFR CLASSIFICATION HAPPENS
+   ↓ appears in
+3. COLLOCATIONS & CONTEXTS (Usage Level)
+Level 1: Word Form (Lemma)
+This is the abstract "word" entry that groups all senses together.
+Word Form: "run"
+├── Part of Speech: verb (primary), noun (secondary)
+├── Phonetic: /rʌn/
+├── Has Senses: [run_v_movement, run_v_operate, run_v_campaign, run_v_continue, run_n_sequence]
+├── Word Family:
+│   ├── run (verb/noun)
+│   ├── runner (noun)
+│   ├── running (gerund/adjective)
+│   ├── ran (past tense)
+│
+├── Overall Frequency: 1K (very high - based on ALL senses combined)
+├── Teaching Note: "Extremely common word with multiple meanings at different levels"
+└── Learner Strategy: "Introduce basic movement sense first (A1), add other senses progressively"
+Key Point: The word form itself doesn't have a CEFR level. Only individual senses do.
+Level 2: Word Senses (The Critical Layer)
+Each distinct meaning gets its own entry with independent classification.
+Sense 1: run_v_movement
+Sense ID: run_v_movement
+Word Form: run
+Sense Number: 1 (primary/most common sense)
+
+Definition: "to move using your legs, going faster than walking"
+
+CLASSIFICATION:
+├── CEFR Level: A1
+├── Frequency Rank (this sense): 450 (very high)
+├── Sense Frequency: 35% of all "run" usage
+├── Thematic Domains: [Daily Life, Sports, Health]
+├── Register: neutral, informal
+├── Tier: Tier 1 (high-frequency everyday)
+├── Part of Speech: verb (intransitive)
+
+LINGUISTIC FEATURES:
+├── Typical Collocations:
+│   ├── run + fast/slowly/quickly (A1)
+│   ├── run + every day/regularly (A2)
+│   ├── go running (A1)
+│   └── run a race/marathon (A2)
+│
+├── Common Patterns:
+│   ├── [Subject] + run (intransitive)
+│   ├── [Subject] + run + [distance/location]
+│   └── [Subject] + run + [manner adverb]
+│
+└── Grammar Prerequisites:
+    ├── Present simple (A1)
+    └── Past simple (A1)
+
+TEST INFORMATION:
+├── Test Relevance: IELTS_Speaking_Part1, TOEIC_Listening
+├── Test Priority: high (very common in basic communication)
+└── Common Test Contexts: "Daily routines, exercise, sports"
+
+LEARNING METADATA:
+├── Difficulty Score: 1.5/10
+├── Productive Priority: HIGH (use in speaking/writing)
+├── Receptive Priority: HIGH (recognize in listening/reading)
+├── Acquisition Age: Early (6-7 years for L1)
+└── Confusion Risk: Low (concrete, easy to demonstrate)
+
+EXAMPLES:
+1. "I run every morning before breakfast." (A1)
+2. "She runs very fast." (A1)
+3. "They ran to catch the bus." (A1)
+4. "Children are running in the park." (A1)
+
+VISUAL/MULTIMEDIA:
+├── Icon: [running person symbol]
+├── Video: [demonstration of running]
+└── Audio: [pronunciation + example sentences]
+
+RELATED SENSES:
+├── Same word: run_v_operate, run_v_campaign (learn later)
+└── Synonyms: jog (B1), sprint (B2), dash (B2)
+Sense 2: run_v_operate
+Sense ID: run_v_operate
+Word Form: run
+Sense Number: 2
+
+Definition: "to manage, operate, or be in charge of something (business, organization, system)"
+
+CLASSIFICATION:
+├── CEFR Level: B1
+├── Frequency Rank (this sense): 1,850
+├── Sense Frequency: 18% of all "run" usage
+├── Thematic Domains: [Business, Education, Technology]
+├── Register: neutral, formal
+├── Tier: Tier 2 (academic/sophisticated)
+├── Part of Speech: verb (transitive)
+
+LINGUISTIC FEATURES:
+├── Typical Collocations:
+│   ├── run + a business/company (B1)
+│   ├── run + a school/organization (B1)
+│   ├── run + a program/system (B1)
+│   ├── run + smoothly/efficiently (B2)
+│   └── run + operations (B2)
+│
+├── Common Patterns:
+│   ├── [Subject] + run + [organization/business]
+│   ├── [Subject] + run + [system/program]
+│   └── be run by [person/organization]
+│
+└── Grammar Prerequisites:
+    ├── Transitive verbs (A2)
+    ├── Passive voice (B1)
+    └── Complex noun phrases (B1)
+
+TEST INFORMATION:
+├── Test Relevance: IELTS_Writing_Task2, IELTS_Reading, TOEIC_Reading
+├── Test Priority: high (common in business/academic contexts)
+└── Common Test Contexts: "Business management, organizational structure, systems"
+
+LEARNING METADATA:
+├── Difficulty Score: 5.5/10
+├── Productive Priority: MEDIUM (useful but not essential for production)
+├── Receptive Priority: HIGH (important to recognize)
+├── Acquisition Age: Late (abstract concept)
+└── Confusion Risk: MEDIUM (learners may confuse with physical "run")
+
+EXAMPLES:
+1. "She runs her own business." (B1)
+2. "The school is run by a board of governors." (B1)
+3. "He runs the company's operations in Asia." (B1)
+4. "The program runs automatically every night." (B1)
+
+LEARNER NOTES:
+├── Common Mistakes:
+│   ├── ❌ "He runs to his business" → ✓ "He runs his business"
+│   ├── ❌ "The system is running by computer" → ✓ "The system is run by computer"
+│   └── Explanation: "This is transitive - needs an object"
+│
+└── Disambiguation from Sense 1:
+    "If you can replace 'run' with 'manage' or 'operate', it's this sense (B1), not the movement sense (A1)"
+
+RELATED SENSES:
+├── Same word: run_v_movement (easier, learned earlier), run_v_campaign (similar level)
+└── Synonyms: manage (A2), operate (B1), oversee (B2), administer (C1)
+
+TEACHING SEQUENCE:
+└── Note: "Introduce AFTER learners have mastered basic transitive verbs and understand business/organizational concepts"
+Sense 3: run_v_campaign
+Sense ID: run_v_campaign
+Word Form: run
+Sense Number: 3
+
+Definition: "to be a candidate in an election; to compete for an elected position"
+
+CLASSIFICATION:
+├── CEFR Level: B2
+├── Frequency Rank (this sense): 3,200
+├── Sense Frequency: 8% of all "run" usage
+├── Thematic Domains: [Social Issues, Culture]
+├── Register: neutral, formal
+├── Tier: Tier 2
+├── Part of Speech: verb (intransitive, with "for")
+
+LINGUISTIC FEATURES:
+├── Typical Collocations:
+│   ├── run for + office/president/parliament (B2)
+│   ├── run + a campaign (B2)
+│   ├── run against + [opponent] (B2)
+│   └── run + successfully/unsuccessfully (B2)
+│
+├── Common Patterns:
+│   ├── [Subject] + run for + [position]
+│   ├── [Subject] + run + in + [election]
+│   └── [Subject] + run against + [opponent]
+│
+└── Grammar Prerequisites:
+    ├── Prepositional verbs (B1)
+    ├── Political vocabulary (B2)
+    └── Reporting structures (B2)
+
+TEST INFORMATION:
+├── Test Relevance: IELTS_Reading, IELTS_Writing_Task2, TOEIC_Reading
+├── Test Priority: medium (common in news/politics contexts)
+└── Common Test Contexts: "Elections, democracy, political systems"
+
+LEARNING METADATA:
+├── Difficulty Score: 6.5/10
+├── Productive Priority: LOW (specialized usage)
+├── Receptive Priority: HIGH (important for news comprehension)
+├── Acquisition Age: Late (requires political understanding)
+└── Confusion Risk: LOW (context makes it clear)
+
+EXAMPLES:
+1. "She's running for president in the next election." (B2)
+2. "He ran against three other candidates." (B2)
+3. "Many young people are running for office." (B2)
+4. "The senator announced he will run for reelection." (B2)
+
+LEARNER NOTES:
+├── Cultural Context: "Common in democratic political systems"
+├── Preposition: "Always 'run FOR' an office, not 'run TO' or 'run AT'"
+└── Disambiguation: "This is specifically about elections, not general competition"
+
+RELATED SENSES:
+├── Same word: run_v_operate (similar B1 level), run_v_movement (much easier A1)
+└── Synonyms: campaign (B2), stand (British, B2), compete (B1)
+Level 3: Collocations & Contexts
+Each sense has specific collocational patterns that help learners recognize and use it correctly.
+Collocation: "run a business"
+├── Links to Sense: run_v_operate (B1)
+├── Frequency: very high
+├── CEFR Level: B1
+├── Pattern: run + article + [organization/system]
+├── Register: neutral, formal
+├── Test Relevance: IELTS_Writing, TOEIC_Reading
+└── Examples:
+    ├── "She runs a successful business."
+    ├── "They run several restaurants."
+    └── "He runs the entire operation."
+
+Collocation: "run for office"
+├── Links to Sense: run_v_campaign (B2)
+├── Frequency: medium
+├── CEFR Level: B2
+├── Fixed Expression: run for + political position
+├── Register: formal
+├── Test Relevance: IELTS_Reading
+└── Examples:
+    ├── "She's running for governor."
+    ├── "He ran for president twice."
+    └── "Many candidates are running for parliament."
+
+Sources:
+* Multi-dimension KG: https://www.sciencedirect.com/science/article/pii/S2405844024014142
+* Duolingo:
+o CEFR: https://research.duolingo.com/papers/mccarthy.emnlp21.pdf
+o https://blog.duolingo.com/how-we-learn-how-you-learn/
+* Grammar → Foundation for CEFR-based grammar organization
+o https://englishprofile.org/?menu=english-grammar-profile (https://www.cambridge.org/elt/blog/2015/11/11/introducing-english-grammar-profile-1-building-profile/ )
+o https://englishprofile.org/?menu=egp-online
+
+* https://www.eapfoundation.com/vocab/general/bnccoca/
+* https://www.eapfoundation.com/vocab/academic/awllists/
+* https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1430060/full
+* https://pmc.ncbi.nlm.nih.gov/articles/PMC11341445/

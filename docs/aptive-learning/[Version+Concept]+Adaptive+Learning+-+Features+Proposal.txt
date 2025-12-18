@@ -1,0 +1,275 @@
+﻿[Version Concept] Adaptive Learning - Features Proposal
+Disclaim:
+* Tài liệu nhằm mục đích thảo luận về các tính năng được cung cấp trong hệ thống Adaptive Learning kết hợp cùng hệ thống Learning để đảm bảo trải nghiệm Test Practice cá nhân hóa dành cho học viên.
+* Các module features có tag [IDEA] là các tính năng cá nhân nghĩ có thể thêm vào để tạo ra trải nghiệm tốt / khác biệt cho sản phẩm khi nghiên cứu → mọi người có thể tham khảo & thảo luận thêm.
+* Việc quyết định phát triển tính năng nào sẽ do định hướng từ ban quản trị & team phát triển sản phẩm & các bộ phận liên quan cùng nhau quyết định dựa trên lộ trình và SOW khả thi, hợp lý.
+
+[Octalysis framework] User Journey Phases
+https://yukaichou.com/gamification-examples/octalysis-complete-gamification-framework/
+
+The four phases of the Octalysis framework are Discovery, Onboarding, Scaffolding, and Endgame. These phases represent a user's journey, moving from the initial introduction to the experience, through learning the ropes and becoming proficient, to becoming a veteran user who remains engaged long-term. 
+* Discovery: The initial phase where users first learn about the product or experience and are convinced to begin the journey. This involves marketing and initial contact that capture their interest through a promise or perceived value.
+* Onboarding: The user's first real experience with the product. This phase is critical for "training" them on how to succeed and introduces them to the core mechanics, objectives, and rules.
+* Scaffolding: The main and longest phase of the user experience, where users perform regular actions to achieve goals and progress further into the experience. It involves regular, repeated actions and often requires a transition from external rewards to internal motivation.
+* Endgame: This phase is for retaining veteran users who have already completed the initial journey. It's about giving them new challenges and reasons to stay engaged, as they might otherwise start seeking new experiences. 
+
+[Version 2]
+Master Concept
+Little Sprout & Knowledge Cards 
+"When users feel they own something, they want to improve it, protect it, and accumulate more."
+- Yu-kai Chou, Octalysis Framework
+The Vision
+This document presents a unified engagement system that transforms abstract learning progress into an emotionally compelling journey.
+By combining Little Sprout (a nurturing companion that grows with the user) and Knowledge Cards (collectible representations of mastered skills), we create a dual-layer motivation system that addresses both emotional connection and intellectual achievement.
+
+The Core Insight
+User research (n=250) reveals that 51.2% of test-prep learners struggle with motivation and consistency. The current Test Practice module addresses what users need to learn, but gamification systems address why they keep coming back.
+By connecting Little Sprout and Knowledge Cards directly to test completion, we transform every practice session into an emotionally rewarding experience.
+* Epic Meaning & Calling (CD1): Users commit to nurturing and protecting their Little Sprout from Day 1
+* Ownership & Possession (CD4): Knowledge Cards create tangible proof of progress that users emotionally own
+
+1. The Unified System Architecture
+1.1 Two Layers, One Journey
+The system operates on two interconnected layers that reinforce each other throughout the user journey:
+Little Sprout Layer (Emotional Core)
+Little Sprout is a companion character that users "adopt" at the beginning of their journey. The Sprout:
+* Grows and evolves as users progress through band levels (4.0 → 5.0 → 6.0 → 6.5+)
+* Displays emotional states reflecting user engagement (happy, tired, wilted, thriving)
+* Develops color shades based on skill mastery patterns
+* Has a bee companion that becomes more active with consistent practice
+Knowledge Cards Layer (Achievement System)
+Knowledge Cards are collectible representations of mastered knowledge components. Each card:
+* Belongs to one of 7 skill class decks (Listening, Reading, Writing, Speaking, Vocab, Grammar, Pronunciation)
+* Features a Guardian Creature unique to its skill class
+* "Feeds" Little Sprout when collected, creating a direct connection between systems
+* Has rarity tiers (Common → Uncommon → Rare → Epic → Legendary) for premium engagement
+1.2 The Symbiotic Relationship
+The magic happens in how these layers interact:
+1. Cards Feed Sprout: Each mastered Knowledge Card provides "nutrients" that help Little Sprout grow
+2. Sprout Reflects Mastery: Sprout's color palette shifts based on which skill areas the user masters
+3. Guardian Synergy: When users collect enough cards in a skill class, its Guardian Creature visits Little Sprout
+4. Evolution Milestones: Major card collection achievements trigger Sprout evolution animations
+
+1.3 The Connection Framework
+The fundamental principle: Every test practice action feeds into the gamification ecosystem, and the gamification ecosystem drives users back to test practice.
+JTBDLittle Sprout ConnectionKnowledge Cards ConnectionJTBD-1: Reach target band before deadlineSprout evolves through band levels (4.0→5.0→6.0→7.0+), creating visual progress toward goalComplete skill decks to unlock "Mastery Milestones" that predict score improvementJTBD-2: Improve efficiently with limited time"Quick Care" sessions: 15-min focused practice keeps Sprout happy without time burden"High-Impact Cards" awarded for targeting weak areas identified by the adaptive systemJTBD-3: Maintain motivation and consistencySprout emotional states (wilting→thriving) create loss-avoidance motivation for daily practiceStreak bonuses unlock rare card variants; card "fading" creates return motivationJTBD-4: Learn from mistakes fasterGuardian Creatures visit when error patterns are corrected, teaching Sprout new skills"Error Buster" cards earned for mastering previously weak question typesJTBD-5: Know if I'm ready for exam"Exam Ready" Sprout state with graduation cap when readiness score >80%"Readiness Certificate" legendary card with predicted score and confidence interval1.4 Test Practice Integration
+The Test Practice module is the primary touchpoint where users spend most of their time. Every test interaction now generates gamification events.
+Test/Practice Completion → Rewards Loop
+When a user completes any test/practice in the Test Practice module, the following chain triggers:
+1. Test Submission: User submits completed test (Listening, Reading, Writing, or Speaking)
+2. Scoring & Analysis: ATLAS processes results, updates knowledge tracing model
+3. Card Generation: System determines which Knowledge Cards are earned based on topics/skills demonstrated
+4. Sprout Feeding: Cards transform into "knowledge nutrients" that visibly flow to Little Sprout
+5. State Update: Sprout happiness increases, potential evolution check triggers
+6. Next Recommendation: Adaptive Learning suggests next test with card preview ("Complete this test to unlock Grammar Card: Conditionals")
+1.5 Skill-to-Deck Mapping
+Each IELTS/TOEIC skill maps to a Knowledge Card deck with its own Guardian Creature
+Có thể chuyển các linh vật về các loại hỗ trợ cho Little Sprout . Lý do chọn concept này vì nó gắn liên với châu Á nói chung khá tốt.
+SkillElementGuardianTest Practice Card SourcesDemoListeningWater (流)Tide Serpent (海韻龍)IELTS Listening Parts 1-4, TOEIC ListeningReadingEarth (地)Archive Tortoise (博學龜)IELTS Reading Passages, TOEIC ReadingWritingFire (火)Phoenix Scribe (鳳筆)Writing Task 1 & 2, Virtual Writing RoomSpeakingAir (風)Echo Bird (鳴風鳥)Speaking Parts 1-3, Pronunciation TestsVocabularyMetal (金)Memory Elephant (寶象)Embedded in all test typesGrammarWood (木)Pattern Spider (織蛛)Writing & Speaking assessmentsPronunciationLight (音)Songbell Moth (韻蛾)Speaking tests with VSR
+2. Phase 1: Discovery
+Duration: First visit to registration (5-15 minutes)  |  User Mindset: "What can this do for me?"
+2.1 Primary Objectives
+* Spark curiosity about the learning journey
+* Preview the emotional reward of Sprout nurturing
+* Show the tangible value of Knowledge Card collection
+* Create anticipation for the "adoption" moment
+
+2.2 Core Drives Activated
+* CD7 Curiosity & Unpredictability: "What will MY Sprout look like at 7.0?"
+* CD1 Epic Meaning & Calling: "I can nurture something while achieving my goals"
+2.3 Little Sprout: Discovery Features
+Landing Page "Sprout Preview"
+The landing page shows an animated "Sprout Journey" visualization:
+* A tiny seed at Band 4.0, barely sprouting
+* Growing taller at 5.0, first leaf appearing
+* Flourishing at 6.0, multiple leaves, bee companion arrives
+* Full bloom at 6.5+, flower opens, vibrant colors
+User prompt: "Start your journey and watch your Sprout grow with your English skills"
+
+"Success Sprouts" Social Proof
+Show real user Sprouts that have reached full bloom:
+* "Minh's Sprout reached Band 7.0 in 90 days" with Sprout screenshot
+* Gallery of evolved Sprouts with different color variations
+* Counter: "Join 700K+ learners nurturing their knowledge garden"
+2.4 Knowledge Cards: Discovery Features
+"Card Collection Preview"
+Interactive preview showing the 7 skill constellations:
+* Tap to see sample cards from each deck
+* Legendary cards glowing mysteriously ("Unlock with mastery")
+* Quick animation showing card → Sprout feeding interaction
+Demo Concept: https://claude.ai/public/artifacts/f70a3ea7-e08f-4fc5-9cf4-aee14d36190e
+3. Phase 2: Onboarding
+Duration: Days 1-7 (First week)  |  User Mindset: "Help me get started"
+3.1 Primary Objectives
+* Create emotional commitment through Sprout "adoption"
+* Establish baseline and personalized learning plan
+* Deliver quick wins through easy card unlocks
+* Build first habits with Sprout care rituals
+3.2 Core Drives Activated
+* CD2 Development & Accomplishment: Quick wins, first badges, baseline completion
+* CD4 Ownership & Possession: "This is MY Sprout, MY cards, MY journey"
+* CD1 Epic Meaning & Calling: Commitment ceremony creates sense of purpose
+3.3 Little Sprout: Onboarding Features
+The "Adoption Ceremony" (Critical Moment)
+After goal setting, users experience a special ritual:
+1. The Seed Arrives: A small seed floats down onto their screen
+2. The Planting: User taps to "plant" the seed into their learning garden
+3. The Naming (Optional): User can name their Sprout or use default
+4. The Promise: User sees message: "Your Sprout grows when you learn. Practice daily to help them flourish!"
+5. First Sprout: Tiny sprout emerges, bee companion appears
+This 30-second ceremony creates the emotional foundation for months of engagement.
+Initial Sprout States
+Based on baseline assessment results, Sprout shows appropriate starting state:
+* Band 4.0-4.5 Start: Seedling in yellow pot, sitting on cloud island
+* Band 5.0-5.5 Start: Small sprout with one leaf, pot slightly larger
+* Band 6.0+ Start: Growing sprout, flower bud forming, bee more active
+3.4 Knowledge Cards: Onboarding Features
+"Starter Pack" Card Rewards
+Immediate gratification through easy unlocks:
+* Complete Profile: 1 Common card per skill class (7 total)
+* Baseline Assessment: 1 Uncommon card in strongest skill area
+* First Practice Session: 2-3 cards based on topics practiced
+* Day 1 Completion: "Day 1 Explorer" achievement card
+Card-Sprout Feeding Animation
+When users earn their first cards, they see the connection:
+1. Card appears with celebration effect
+2. Card transforms into light particles
+3. Particles flow to Little Sprout
+4. Sprout glows happily, shows gratitude animation
+5. Progress indicator updates
+3.5 Week 1 Engagement Calendar
+Structured progression through first week:
+* Day 1: Adoption ceremony, starter cards, tutorial
+* Day 2: First Daily Goal completion, Sprout responds
+* Day 3: Streak begins, 3-day card bonus preview
+* Day 4-6: Building habits, watching Sprout grow
+* Day 7: "Week 1 Warrior" achievement, Sprout celebration
+3.6 Success Metrics for Onboarding
+* Adoption ceremony completion: Target 95%+
+* Baseline assessment completion: Target 85%+
+* Day 7 retention: Target 65%+
+* Average cards earned Week 1: Target 15+
+4. Phase 3: Scaffolding
+Duration: Weeks 2-8 (Core learning period)  |  User Mindset: "Am I making progress?"
+4.1 Primary Objectives
+* Deepen emotional bond with Sprout through daily care
+* Drive collection completion through Zeigarnik effect
+* Maintain momentum with loss avoidance mechanics
+* Build competence through adaptive learning
+4.2 Core Drives Activated
+* CD3 Empowerment of Creativity: Deck customization, study path choices
+* CD6 Scarcity & Impatience: "Only 45 days until exam" pressure
+* CD8 Loss & Avoidance: "Don't let your Sprout wilt!"
+* CD4 Ownership & Possession: Growing card collection, Sprout customization
+4.3 Little Sprout: Scaffolding Features
+Dynamic Emotional States
+Sprout's appearance reflects user engagement patterns:
+* Thriving (Daily practice): Bright colors, animated leaves, happy expression, active bee
+* Content (Regular practice): Normal colors, occasional animation, neutral expression
+* Tired (1-2 days missed): Slightly droopy, muted colors, yawning, sleepy bee
+* Wilting (3+ days missed): Droopy leaves, sad expression, worried bee bringing water
+Color Evolution System
+Sprout develops unique color palette based on skill mastery:
+* Listening Focus: Teal undertones appear in leaves
+* Reading Focus: Amber highlights develop
+* Writing Focus: Blue-green gradient emerges
+* Speaking Focus: Warm coral accents
+* Balanced Master: Rainbow spectrum with golden flower
+Guardian Creature Visits
+When users reach 50% collection in a skill deck, that Guardian visits:
+* Listening Guardian (Wave Fox): Visits Sprout, teaches it to listen to sounds
+* Reading Guardian (Lore Turtle): Shares ancient wisdom with Sprout
+* Writing Guardian (Inkwell Owl): Teaches Sprout to trace patterns
+* Speaking Guardian (Echo Phoenix): Helps Sprout find its voice
+* Vocab Guardian (Memory Elephant): Shares word treasures with Sprout
+* Grammar Guardian (Architect Spider): Shows Sprout how to build structures
+* Pronunciation Guardian (Songbell Moth): Teaches Sprout musical sounds
+Loss Avoidance: "Sprout Care" Notifications
+Gentle nudges framed around Sprout's wellbeing:
+* Day 1 missed: "Your Sprout is wondering where you are!"
+* Day 2 missed: "Your Sprout is looking a bit tired. A quick practice would help!"
+* Day 3 missed: "Your Sprout needs you! They're starting to wilt."
+* Streak at risk: "Your 14-day streak protects your Sprout's growth. Don't break it!"
+4.4 Knowledge Cards: Scaffolding Features
+Collection Progress Dashboard
+Visual "constellation map" showing all 7 skill areas:
+* Stars light up as cards are earned
+* Constellation lines connect when related skills are mastered
+* Progress bars per deck (e.g., "Listening: 23/45 cards")
+* "Next card to unlock" preview with path to earn it
+Zeigarnik-Driven "Almost There" Triggers
+When users reach 60-70% deck completion, special prompts appear:
+* "You're 7 cards away from completing the Listening deck!"
+* "Complete the Grammar deck to unlock the Architect Spider's full form"
+* Visual progress showing the gap to completion
+Skill Decay and Card Maintenance
+Cards can "fade" if skills aren't practiced, creating return motivation:
+* Visual indicator: Cards dim/grey out when mastery decays
+* Sprout reaction: Sprout shows concern when cards fade
+* Recovery path: Quick review session can restore card brightness
+* Alert: "3 of your Grammar cards are fading-review to keep them bright!"
+4.5 Success Metrics for Scaffolding
+* Weekly active practice rate: Target 65%+ (3x/week)
+* Daily check-in rate: Target 60%+
+* Average deck completion: Target 40%+ by Week 8
+* 30-day retention: Target 65%+
+* Sprout-related notification engagement: Target 45%+
+5. Phase 4: Endgame
+Duration: Final 2-4 weeks before exam  |  User Mindset: "Am I ready for the exam?"
+5.1 Primary Objectives
+* Celebrate the journey and Sprout's full evolution
+* Validate readiness through complete card collection
+* Build confidence for exam day
+* Create social sharing moments
+* Establish foundation for continued engagement post-exam
+5.2 Core Drives Activated
+* CD2 Development & Accomplishment: Mastery validation, score prediction
+* CD5 Social Influence & Relatedness: Sharing evolved Sprout, leaderboards
+* CD7 Curiosity & Unpredictability: "What will my predicted score be?"
+5.3 Little Sprout: Endgame Features
+Full Bloom Evolution
+When users approach target score, Sprout reaches maximum evolution:
+* Visual transformation: Flower opens fully, revealing colors based on skill mastery pattern
+* Bee evolution: Bee companion gains crown or special accessories
+* Special animation: Celebratory sequence showing journey from seed to bloom
+* All Guardians present: Guardians from completed decks gather around Sprout
+"Exam Ready" Sprout State
+Special state when readiness score hits threshold:
+* Sprout wears a graduation cap
+* Confidence meter shows readiness percentage
+* Message: "Your Sprout believes you're ready! You've got this!"
+Sprout's "Good Luck" Message
+On exam day, users receive personalized encouragement:
+* Animated Sprout giving encouragement
+* Summary of their journey (days practiced, cards earned, skills mastered)
+* "We've grown together. Now go show them what you've learned!"
+5.4 Knowledge Cards: Endgame Features
+Deck Completion Celebrations
+When users complete a full deck:
+* Constellation lighting: Full constellation illuminates in the sky map
+* Guardian evolution: Guardian creature achieves final form
+* Legendary card unlock: Exclusive "Master" card for that skill class
+* Sprout celebration: Special animation with Sprout and Guardian
+Readiness Score Card
+Special card summarizing user's exam readiness:
+* Predicted band score with confidence interval
+* Per-skill readiness indicators
+* Cards mastered count
+* Shareable to social media
+Social Sharing Features
+Multiple sharing formats:
+* "My Sprout's Journey": Before/after comparison showing evolution
+* "My Card Collection": Showcase of rarest/most impressive cards
+* "Ready for IELTS/TOEIC": Readiness badge with predicted score
+Post-Exam Continuation
+After exam, system provides paths to continue:
+* Higher target: "Help your Sprout grow to Band 8.0!" (new evolution tier)
+* Different exam: "Your Sprout can learn TOEIC skills too!"
+* Mentor role: "Help other Sprouts grow-become a community mentor"
+* Seasonal content: Limited-time card collections and Sprout accessories
+5.5 Success Metrics for Endgame
+* Score prediction accuracy: Target ±0.5 bands 90%+
+* Target score achievement rate: Target 80%+
+* Social share rate: Target 25%+
+* Post-exam continuation rate: Target 40%+
+* NPS score: Target +55

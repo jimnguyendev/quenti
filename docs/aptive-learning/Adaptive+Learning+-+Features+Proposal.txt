@@ -1,0 +1,170 @@
+﻿Adaptive Learning - Features Proposal
+Disclaim:
+* Tài liệu nhằm mục đích thảo luận về các tính năng được cung cấp trong hệ thống Adaptive Learning kết hợp cùng hệ thống Learning để đảm bảo trải nghiệm Test Practice cá nhân hóa dành cho học viên.
+* Các module features có tag [IDEA] là các tính năng cá nhân nghĩ có thể thêm vào để tạo ra trải nghiệm tốt / khác biệt cho sản phẩm khi nghiên cứu → mọi người có thể tham khảo & thảo luận thêm.
+* Việc quyết định phát triển tính năng nào sẽ do định hướng từ ban quản trị & team phát triển sản phẩm & các bộ phận liên quan cùng nhau quyết định dựa trên lộ trình và SOW khả thi, hợp lý.
+Overview
+The Four Phases
+PhaseUser MindsetPrimary Goal1. Discovery"What can this do for me?"Spark curiosity, show value proposition2. Onboarding"Help me get started"Establish baseline, build first habits3. Scaffolding"Am I making progress?"Build competence, maintain momentum4. Endgame"Am I ready for the exam?"Achieve mastery, reach target scoreModule Integration Across Phases
+Each module plays different roles as users progress through their journey:
+ModuleDiscoveryOnboardingScaffoldingEndgameLearning ProfilePreview dashboardGoal setup, baselineProgress tracking, analyticsReadiness scoreDaily Goals-First tasks, tutorialTime-optimized tasksFinal push modeTP Guide [Optional]Sample testsEasy test sequenceAdaptive progressionMock examsAdaptive Learning-Initial calibrationFull personalizationPrediction engineGamificationSocial proofFirst badgesStreaks, achievementsLeaderboards, socialTP Guide: module có khả năng conflict với Daily Goals trong việc đưa ra lộ trình cho học sinh học theo từng ngày và phần design theo Skill Focus nên cần cân nhắc xem có nên tiếp tục sử dụng để navigate cho học viên không trong quá trình implement các tính năng
+
+Phase 1: Discovery
+Duration: First visit to registration (typically 5-15 minutes) 
+User State: Exploring, evaluating, comparing options
+Core Drives Active
+* CD7 (Curiosity & Unpredictability): "What can this platform do that others can't?"
+* CD1 (Epic Meaning): "This could change my future"
+JTBD Addressed
+* JTBD-1: "Help me reach my target band score before my deadline"
+* JTBD-5: "Help me know if I'm ready for the real exam"
+Features & Modules
+1. Landing Page Value Proposition: Show predicted score improvement, success stories, AI-powered personalization promise
+Vấn đề hiện tại:
+* Đang đi từ trang Product của Test Practice (https://prepedu.com/vi/ielts/test-practice ) → khi ấn bắt đầu sẽ gặp rào cản về Login (do đi từ hệ thống web business → learning) nên sẽ bị drop ở bước này
+* Trải nghiệm sẽ chưa được đồng bộ giữa 2 hệ thống sau khi team Learning upgrade
+* Cần handle được luồng khám phá về hệ thống trước khi phải đăng ký tài khoản (ví dụ như làm bài kiểm tra đầu vào → login để xem kết quả như MST)
+Phương án có thể xử lý
+* Tách Test Practice thành 1 module độc lập hoặc domain hoàn toàn mới tuy nhiên sẽ có rào cản về SEO / Scope of work / kỹ thuật
+
+2. Quick Assessment Preview: Free entry test (MST) diagnostic to show immediate value for users
+
+3. [IDEA] Goal Feasibility Calculator (Optional): "Enter your target band and exam date → See if it's achievable" → Sử dụng để làm Input cho Goal Tracking cho người dùng khi vào module Test Practice trong bước thiết lập Profile để tạo trải nghiệm cá nhân hóa đầu tiên
+The feature addresses the fundamental question every prospective IELTS/TOEIC/HSK learner has: "Can I actually achieve my target score in time?" It's positioned as the third element on the landing page, following the value proposition and quick assessment preview.
+* Trong quá trình các trung tâm tư vấn cho học sinh thường sẽ chọn 1 lộ trình tối ưu để học viên đạt được tiêu. Ví dụ: https://docs.google.com/spreadsheets/d/18XDYRzcZopPYRKMIOCeDFEAVzXKT3MWWcIcuCg164mU/edit?gid=0#gid=0
+* Khi học viên chọn xong → chọn chiến thuật tối ưu → apply vào mục tiêu đầu ra với điểm kỳ vọng cho từng kỹ năng → tracking kết quả của học viên theo thời gian
+Demo: 
+* v1: https://claude.ai/public/artifacts/8a5881ab-c69d-40c7-9855-5959bd04e2b1 
+* v2 (with strategy): https://claude.ai/public/artifacts/2ba0f2c9-046e-47c9-9d1d-8e438c43c741
+* v3: https://claude.ai/public/artifacts/c939b727-7711-49a7-bf5f-7bff9d93f0a9 / https://claude.ai/public/artifacts/11a0c2d9-88ca-472a-9a86-2bd01f66dd49
+4. Social Proof Dashboard: 100K+ users (total high achievers), 40% retention metrics, testimonials
+
+API Endpoints Involved
+* GET /api/v1/entry-test/{productLine}
+* POST /api/v1/test-practice/plan/feasibility-check
+
+Phase 2: Onboarding
+Duration: Days 1-7 (First week after registration)
+User State: Learning the system, establishing baseline, building first habits
+
+Core Drives Active
+* CD2 (Accomplishment): Quick wins, first badge earned, baseline assessment completed
+* CD4 (Ownership): "This is MY test practice plan, MY profile, MY goals"
+* CD3 (Empowerment): Learning how to use the system effectively
+JTBD Addressed
+* JTBD-1: Setting target band and exam date
+* JTBD-3: "Help me maintain motivation" - Building first streak
+Features & Modules
+Learning Profile Setup
+* Goal Setting Wizard: Target band (e.g., 7.0), exam date, available hours/week [Input manual or from Goal Feasibility Calculator]
+* Baseline Assessment: Full test to establish current band (5.0-5.5 typical)
+* Learning Plan Generation: Personalized milestones, skill priorities, weekly targets
+* Profile Visualization: Gap analysis showing Current → Target progression
+Cần cân nhắc có nên đưa [Full test] vào không vì việc này sẽ rất tốt thời gian của học viên. Ưu điểm là sẽ benchmark được chính xác trình độ ban đầu của học viên để hạn chế được vấn đề cold-start
+Daily Goals Initialization
+* First 3 Tasks: Simplified, achievable tasks to build confidence
+* Streak System Introduction: Day 1 badge, "Keep going" encouragement (Optional - ngoài ra cần cân nhắc có nên yếu tố streak vào trong Test Practice không)
+* Task Completion Tutorial: Guided walkthrough of completing first test (Luyện theo 1 Task Format của Listening / Reading hoặc trả lời 1 câu hỏi Part 1 của Speaking)
+Test Practice Guidance
+* Personalized Practice Sequence: Skill Focus → Task Format → Full Skill progression based on baseline
+
+API Endpoints Involved
+* GET /api/v1/daily-goals/today
+* GET /api/v1/gamification/streak
+* POST /api/v1/learning-events/signal → Endpoint chung để gửi các events cho hệ thống Learning Profile & ITS/ATLAS System
+
+Phase 3: Scaffolding
+Duration: Weeks 2-8 (Core learning period)
+User State: Building competence, developing routines, facing challenges
+Core Drives Active
+* CD3 (Empowerment & Creativity): Choosing practice modes, customizing test practice plans
+* CD6 (Scarcity): "Only 45 days until exam" countdown pressure
+* CD8 (Loss Avoidance): "Don't break your 14-day streak!" notifications
+* CD2 (Accomplishment): Weekly milestone celebrations, skill improvements
+JTBD Addressed
+* JTBD-2: "Help me improve efficiently with limited time"
+* JTBD-3: "Help me maintain motivation and consistent practice"
+* JTBD-4: "Help me learn from my mistakes"
+Features & Modules
+Adaptive Learning Engine
+1. Knowledge Tracing (BKT): Real-time mastery tracking across knowledge components
+2. Adaptive Test Recommendation: Optimal difficulty zone (P(correct) ~ 60-75%)
+3. Smart Remediation Generator: AI-powered targeted practice for weak areas and other knowledge components based on space repetition
+1. Targeted Practice for weak areas (focus on weaknesses caused by misconceptions, not on unlearned knowledge components)
+2. Smart Review Learned knowledge components by Spaced Repetition (using SuperMemo 2 or Free Spaced Repetition Scheduler algorithm)
+Daily Goals System
+* Time-Optimized Tasks: ROI-based task selection (maximize Δband/hour)
+* Dynamic Task Count: 3-5 tasks based on user behavior and time available
+* Quick Win Guarantee: At least 1 achievable task daily for motivation
+Learning Profile Analytics
+* Mistake Journal: Clustered error patterns with remedial links
+* Efficiency Dashboard (Optional): "0.025 bands/hour" improvement tracking?
+* Half-life Decay Alerts: "Your Listening skills are fading! Review now"
+Gamification Layer
+* Streak Protection: Freeze tokens, comeback bonuses
+* Achievement Badges: "7-Day Warrior", "Reading Master", "Perfect Week"
+* Progress Celebrations: "You improved 0.5 bands this month!"
+🧩 Challenges:
+* Trong phase này thì điều quan trọng nhất để tạo motivation cho người dùng là phải trả lời được câu hỏi "Am I Making Progress?" / "Tôi có đang tiến bộ không?"
+* Cần có cách thể hiện được các Knowledge Components (chủ điểm kiến thức trong hệ thống Adaptive Knowledge Graph)một cách trực quan và sinh động cho học sinh nhưng phải thể hiện được các Class & che dấu các khái niệm phức tạp bên dưới (relationships, constrains,...)
+* Tạo ra yếu tố gamification và 1 master concept để người học theo đuổi việc hoàn thiện các kỹ năng còn thiếu để mastery các chủ điểm kiến thức. Có thể coi các chủ điểm kiến thức là các card để người dùng đi thu thập & chinh phục
+* https://claude.ai/public/artifacts/cf331b1c-342a-432f-9d14-5abcbf67a003
+* https://claude.ai/public/artifacts/3a1f5bd0-50bb-48a1-bbf3-8c54d09797af
+* https://claude.ai/public/artifacts/f70a3ea7-e08f-4fc5-9cf4-aee14d36190e
+Ngoài ra sẽ cần introduce 1 khái niệm mới là "Collection" để gom nhóm các thông tin có rất nhiều nodes như Vocabulary cần thống nhất cùng team SMEs
+API Endpoints Involved
+* GET /api/v1/adaptive-learning/recommendations/next-test
+* GET /api/v1/adaptive-learning/recommendations/next-test-set?
+-> Tính năng: Bộ đề dành cho bạn khi người dùng truy cập Library hoặc gợi ý test tiếp theo người dùng có thể làm để cải thiện các điểm yếu.
+* POST /api/v1/adaptive-learning/generate-remediation → tính năng: tạo ra phiên học để khắc phục các điểm yếu của người dùng 
+
+* GET /api/v1/learning-profile/efficiency → tính năng: hiển thị được hiệu quả học tập để giúp người dùng theo dõi được mức độ tiến bộ theo thời gian đã dành ra (0.025 bands/hour) [OPTIONAL]
+* GET /api/v1/learning-profile/decay-status → tính năng: gợi ý kỹ năng / dạng bài nào học viên đã lâu không review có khả năng bị decay nên cần phải review lại
+* GET /api/v1/learning-profile/mistake-journal → tính năng gợi ý: đưa ra các pattern mắc lỗi (theo số lượng - tần suất), các lỗi hay gặp phải nhiều nhất của học viên trong quá trình luyện tập. Ví dụ khi làm Speaking hay phát âm sai "t" → CTA: luyện phát âm "t" 
+* GET /api/v1/gamification/achievements → các achievements người dùng collect được trong quá trình luyện đề (sử dụng badges)
+* GET /api/v1/daily-goals/time-optimized → tính năng: quick practice, đưa ra mục tiêu nào để người dùng luyện nhanh chỉ trong vòng 10-15 phút
+QnA
+* Vũ: Giả sử có 2000 Cards thì rõ ràng lên UI rất khó → học viên cảm thấy nhiều → cần tìm giải pháp gom nhóm thông tin hiệu quả hơn (Nam sẽ trao đổi lên group chung để cùng các cô thảo luận)
+* Hảo: bị phụ thuộc vào mastery → rủi ro cao → chỉ dùng mastery để đưa ra insight cho user
+o Phương án: đưa ra các tính năng liên quan tới gợi ý remediation mistake-journal weakness
+* Hảo: chưa hỗ trợ được cho pattern sai do chưa đủ event
+* Hảo: làm sao để giải quyết được vấn đề cold-start
+o 1 KC không có 0% (chỉ có unknown)
+* Nam: đề xuất tặng course free để giải quyết việc học viên có thể access vào resource/content nào phù hợp để dạy KC cho bạn
+o Hảo: Task Format - Aca có thể tạo ra dạng bài / section nội dung học để dạy giảng bài
+
+Phase 4: Endgame
+Duration: Final 2-4 weeks before exam
+User State: Preparing for exam, building confidence, mastery validation
+Core Drives Active
+* CD2 (Accomplishment): Achieving target score in mock exams
+* CD7 (Curiosity): "What will my predicted score be?"
+* CD5 (Social Influence): Comparing with peers, sharing success stories
+* CD8 (Loss Avoidance): "Don't waste 3 months of preparation"
+JTBD Addressed
+* JTBD-1: "Help me reach my target band score before my deadline"
+* JTBD-5: "Help me know if I'm ready for the real exam"
+Features & Modules
+Exam Readiness System
+1. Readiness Score: "You are 78% ready for your target 7.0"
+2. Score Prediction: ML-based prediction with confidence interval (e.g., 6.5-7.0)
+3. Skill Readiness Breakdown: Per-skill analysis (Listening: Ready, Writing: Needs work)
+4. "Ready to Book" Indicator: Clear recommendation when user should schedule exam
+Mock Exam Simulation
+* Full Exam Experience: Timed tests matching real IELTS/TOEIC format
+* Realistic Scoring: AI-powered Writing/Speaking assessment
+* Post-Exam Analysis: Detailed breakdown with improvement recommendations
+Final Push Mode
+* Exam Countdown: "14 days until your exam" with daily checklist
+* Weakness Blitz: Intensive practice on remaining weak areas
+* Confidence Building: Review of achievements, progress visualization
+Social & Community
+* Leaderboards: Weekly rankings by improvement, streak, scores
+* Study Groups: Connect with peers at similar levels
+* Success Stories: Share and celebrate exam achievements
+API Endpoints Involved
+* GET /api/v1/apdative-learning/prediction/exam-readiness → so sánh target & trình độ hiện tại + confidence → sẵn sàng để đi thi chưa
+* POST /api/v1/exam-simulation/create
+* GET /api/v1/exam-simulation/{id}/results
+* GET /api/v1/social/leaderboard
+* GET /api/v1/learning-plan/{id}/progress

@@ -1,0 +1,363 @@
+﻿User Journey
+Visual Journey Map Overview
+┌─────────────┐    ┌──────────┐    ┌──────────┐    ┌──────────┐    ┌──────────┐    ┌──────────┐
+│   ENTRY     │───▶│   GOAL   │───▶│  LEARN   │───▶│  DAILY   │───▶│  TRACK   │───▶│   EXAM   │
+│ Diagnostic  │    │  Setting │    │   Path   │    │ Practice │    │ Mastery  │    │  Ready   │
+└─────────────┘    └──────────┘    └──────────┘    └──────────┘    └──────────┘    └──────────┘
+     30 min           5-10 min       Ongoing          Daily           Weekly          D-Day
+     (MST)         (SP / TP Guide)   (SP/MC/TP)    (Daily Goals)    (LP Summary)    (Mock Test)
+Phase 1: Test Practice Integration
+Core Principle
+Users think in test structure terms:
+* Skills (L/R/W/S) → Task Formats (question types) or Speaking Topics (Parts 1/2/3).
+* They want to see scores, predictions, gaps, and clear paths to improvement.
+User Mental Model
+How Test-Takers Think:
+━━━━━━━━━━━━━━━━━━━━
+
+"What's my Reading score?" → Band 5.5
+"Why is it low?" → Weak at Matching Headings (38%)
+"How to improve?" → Practice these question types
+"When will I reach 6.5?" → 6 weeks with daily practice
+"What exactly should I do?" → Today: 8 Matching Heading questions
+Test practice Dashboard
+Primary User View: Skills Overview
+📊 IELTS PERFORMANCE CENTER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Band Progress            Days to Exam: 45
+5.0 ──── 5.5 ──── 6.0 ──── 6.5 ──── 7.0
+     ████████████░░░░░░░░░░
+     You: 5.5 ↑   Target ↑
+     
+Better than 68% of users targeting 6.5
+Predicted Achievement: Band 6.3 ⚠️
+
+SKILL PERFORMANCE                        Status
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━    ━━━━━
+
+📖 READING                               
+   Current: 5.5 → Predicted: 5.8 → Target: 6.5
+   █████████████░░░░░░░░░░ 55%
+   Weakest: Matching Headings (38%)     [Practice]
+
+🎧 LISTENING
+   Current: 6.0 → Predicted: 6.2 → Target: 6.5
+   ████████████████░░░░░░ 75%
+   Weakest: Part 3 Discussion (45%)     [Practice]
+
+✍️ WRITING
+   Current: 5.0 → Predicted: 5.3 → Target: 6.5
+   ████████░░░░░░░░░░░░░░ 33%
+   Weakest: Task 2 Coherence (42%)      [Practice]
+
+💬 SPEAKING
+   Current: 6.0 → Predicted: 6.1 → Target: 6.5
+   ████████████████░░░░░░ 75%
+   Weakest: Part 2 Long Turn (48%)      [Practice]
+
+THIS WEEK'S PROGRESS
+━━━━━━━━━━━━━━━━━━━
+✅ Reading: +0.1 band (38% → 42% Matching Headings)
+✅ Practice: 12/14 daily goals completed
+⚠️ Focus needed: Writing showing slow progress
+
+[Start Today's Practice] [View Detailed Analysis]
+Skill Deep-dive
+📖 READING BREAKDOWN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Current: 5.5 | Predicted: 5.8 | Target: 6.5
+Path to 6.5: 6 weeks intensive practice needed
+
+TASK FORMAT PERFORMANCE
+━━━━━━━━━━━━━━━━━━━━━━
+                      Accuracy  Questions  Action
+Matching Headings     38% 🔴    89/234    [Practice Now]
+True/False/NG        45% 🔴    124/276   [Practice Now]
+Summary Completion   58% 🟡    76/131    [Weekly Review]
+Multiple Choice      72% 🟢    156/217   [Maintain]
+Sentence Completion  76% 🟢    89/117    [Skip]
+Diagram Labeling     82% 🟢    45/55     [Skip]
+
+YOUR PATH TO 6.5
+━━━━━━━━━━━━━━━
+Week 1-2: Focus on Matching Headings (38% → 60%)
+Week 3-4: Improve True/False/NG (45% → 65%)
+Week 5-6: Polish all formats (Overall → 6.5)
+
+[Start Week 1 Focus] [Back to Dashboard]
+📖 READING ANALYSIS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Current: Band 5.5 | Target: Band 6.5
+Last Test: Oct 27 (Score: 22/40)
+
+Performance Trajectory
+Band
+7.0 ┤                           🎯 Target
+6.5 ┤                    ....●
+6.0 ┤              ...●°°      ← Predicted
+5.5 ┤        ●──●°°            ← Current
+5.0 ┤  ●──●°°
+    └─────────────────────────────────
+     Sep  Oct  Nov  Dec  Jan
+
+TASK FORMAT PERFORMANCE
+━━━━━━━━━━━━━━━━━━━━━━
+
+Format               Accuracy  Impact  Priority
+─────────────────────────────────────────────
+Matching Headings    38% 🔴    High    CRITICAL
+- Last 20 questions: 8/20 correct
+- Trend: Declining ↘
+- Issue: Paraphrase confusion
+- Fix: [Practice Now] [Learn Strategy]
+
+True/False/NG        45% 🔴    High    CRITICAL  
+- Last 20 questions: 9/20 correct
+- Trend: Stable →
+- Issue: Overthinking "Not Given"
+- Fix: [Practice Now] [Watch Video]
+
+Multiple Choice      72% 🟢    Medium  MAINTAIN
+- Last 20 questions: 14/20 correct
+- Trend: Improving ↗
+- Strength: Good elimination skills
+- Action: [Quick Review]
+
+Summary Completion   58% 🟡    Medium  IMPROVE
+- Last 20 questions: 12/20 correct
+- Trend: Improving ↗
+- Issue: Vocabulary gaps
+- Fix: [Vocabulary Builder]
+
+Sentence Completion  76% 🟢    Low     MAINTAIN
+- Last 20 questions: 15/20 correct
+- Trend: Stable →
+- Strength: Good scanning
+- Action: [Maintain Weekly]
+
+Diagram Labeling    82% 🟢    Low     STRONG
+- Last 20 questions: 16/20 correct
+- Trend: Stable →
+- Strength: Visual processing
+- Action: [Skip Practice]
+
+TODAY'S FOCUS
+━━━━━━━━━━━━
+Priority 1: Matching Headings (38%)
+- 10 adaptive questions (15 min)
+- Strategy video (5 min)
+- Total time: 20 min
+- Expected improvement: +5%
+
+[Start Priority Practice] [Custom Selection]
+🎧 LISTENING ANALYSIS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Current: Band 6.0 | Target: Band 6.5
+Last Test: Oct 26 (Score: 26/40)
+
+SECTION PERFORMANCE
+━━━━━━━━━━━━━━━━━
+
+Part 1: Social/Transactional    75% ████████░░
+- Everyday conversation
+- Strength: Number/detail capture
+- Maintain with weekly practice
+
+Part 2: Monologue               65% ███████░░░
+- Single speaker on general topic
+- Issue: Missing signpost words
+- [Practice Monologues]
+
+Part 3: Discussion              45% █████░░░░░ 🔴
+- 2-4 people academic discussion
+- Weakness: Speaker identification
+- [Focus Practice] [Learn Strategy]
+
+Part 4: Academic Lecture        60% ██████░░░░
+- University-style lecture
+- Issue: Note-taking speed
+- [Note-taking Technique]
+
+TASK TYPES WITHIN SECTIONS
+━━━━━━━━━━━━━━━━━━━━
+
+Multiple Choice         68% ███████░░░
+Matching               52% █████░░░░░ ⚠️
+Plan/Map/Diagram       71% ███████░░░
+Form/Note Completion   73% ███████░░░
+Sentence Completion    58% ██████░░░░ ⚠️
+Short Answer           70% ███████░░░
+
+IMPROVEMENT PLAN
+━━━━━━━━━━━━━━
+Week 1: Part 3 Discussion Focus
+Week 2: Matching & Sentence Completion
+Week 3: Full test practice
+
+[Start Part 3 Practice] [View Weekly Plan]
+💬 SPEAKING ANALYSIS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Current: Band 6.0 | Target: Band 6.5
+Last Assessment: Oct 25
+
+PART PERFORMANCE
+━━━━━━━━━━━━━━
+
+Part 1: Introduction & Interview (4-5 min)
+Band Score: 6.5 ████████░░
+Strong Topics: Work, Hobbies, Daily routine
+Weak Topics: Technology, Environment 🔴
+- Issue: Limited vocabulary range
+- [Practice Weak Topics] [Vocabulary Bank]
+
+Part 2: Individual Long Turn (3-4 min)
+Band Score: 5.5 ██████░░░░ 🔴
+Recent Topics Performance:
+- Describe a person: 6.0 ✓
+- Describe an event: 5.5 ⚠️
+- Describe a place: 5.0 🔴
+- Describe an object: 5.5 ⚠️
+Issues: 
+- Running out of ideas at 1.5 minutes
+- Lack of coherent structure
+- [2-Minute Strategy] [Topic Card Practice]
+
+Part 3: Discussion (4-5 min)
+Band Score: 6.0 ███████░░░
+Strong Areas: Expressing opinions
+Weak Areas: Abstract topics, Examples 🔴
+- Issue: Limited range of linking words
+- [Advanced Connectors] [Abstract Topics Practice]
+
+CRITERIA SCORES
+━━━━━━━━━━━━━
+Fluency & Coherence:    5.5 🔴 [Improve]
+Lexical Resource:        6.0 🟡 [Expand]
+Grammar Range:          6.0 🟡 [Advance]
+Pronunciation:          6.5 🟢 [Maintain]
+
+[Start Part 2 Practice] [View Topic Predictions]
+✍️ WRITING ANALYSIS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Current: Band 5.0 | Target: Band 6.5
+Last Assessment: Oct 24
+
+TASK PERFORMANCE
+━━━━━━━━━━━━━━
+
+Task 1 (20 min, 150 words)
+Band Score: 5.5 ██████░░░░
+
+By Type:
+- Line Graph:        6.0 ✓
+- Bar Chart:         5.5 →
+- Process Diagram:   5.0 🔴
+- Maps:             4.5 🔴
+- Tables:           5.5 →
+
+Issues:
+- Overview paragraph weak
+- Data selection random
+- Vocabulary repetitive
+[Practice Process & Maps] [Task 1 Templates]
+
+Task 2 (40 min, 250 words)
+Band Score: 4.5 █████░░░░░ 🔴
+
+By Essay Type:
+- Opinion:           5.0 
+- Discussion:        4.5 🔴
+- Problem-Solution:  4.5 🔴
+- Two-part Question: 5.0
+
+CRITERIA BREAKDOWN
+━━━━━━━━━━━━━━━━
+Task Response:          4.5 🔴 Critical
+Coherence & Cohesion:   4.5 🔴 Critical
+Lexical Resource:       5.0 🟡 Improve
+Grammar:               5.5 🟡 Improve
+
+Main Issues:
+- Ideas not fully developed
+- Paragraphs lack clear topic sentences
+- Limited linking words
+- Basic vocabulary repeated
+
+[Task 2 Intensive] [Essay Structure Guide]
+Daily Actionable Goals
+📅 TODAY'S ADAPTIVE GOALS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+How much time do you have today?
+
+[15 min] [30 min] [45 min] [1 hour] [1.5 hours] [2+ hours]
+
+Selected: 45 minutes
+━━━━━━━━━━━━━━━━━━━━
+
+CORE GOALS (45 min)
+━━━━━━━━━━━━━━━━━━
+
+1. 🔴 CRITICAL: Reading - Matching Headings
+   • 8 questions (adaptive difficulty)
+   • Expected time: 15 minutes
+   • Current: 38% → Target today: 42%
+   • [Start] [Skip] [Replace]
+
+2. 🔴 CRITICAL: Writing - Task 2 Body Paragraph
+   • Write 1 paragraph on given topic
+   • Expected time: 20 minutes
+   • Focus: Topic sentences & coherence
+   • [Start] [Skip] [Replace]
+
+3. 🟡 IMPORTANT: Listening - Part 3 Practice
+   • 1 complete Part 3 section
+   • Expected time: 10 minutes
+   • Current: 45% → Target: 48%
+   • [Start] [Skip] [Replace]
+
+Progress: ○○○ 0/3 completed
+Estimated total: 45 minutes
+
+EXTENDED GOALS (if you finish early)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
++ Vocabulary: 10 words from errors (10 min)
++ Reading: 5 True/False/NG questions (8 min)
++ Speaking: Record Part 2 response (5 min)
+
+[Start First Goal] [Shuffle Order]
+Performance Analytics That Matter
+📊 PERFORMANCE INSIGHTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+This Week vs Last Week:
+
+Reading Improvement:
+- Matching Headings: 35% → 38% (+3%) ↗
+- True/False/NG: 45% → 45% (0%) →
+- Overall: +1.5% improvement
+- At this rate: 6.0 in 4 weeks
+
+Time Efficiency:
+- Avg time per question: 92 sec → 87 sec ✓
+- Accuracy maintained at 58%
+- Speed improving without sacrifice
+
+Error Patterns:
+Most Common Mistakes:
+1. Selecting headings with exact words (12 times)
+2. Marking "False" when should be "NG" (8 times)
+3. Missing paraphrases (15 times)
+
+Strengths Emerging:
+✓ Multiple choice improving (+8%)
+✓ Scanning speed increased 15%
+✓ Vocabulary recognition better
+
+[View Detailed Stats] [Export Report]
